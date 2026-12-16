@@ -181,4 +181,4 @@ body:not([data-mode="service"]) [data-mode-panel="service"]{display:none !import
 @media (max-width:991.98px){.header-spacer{height:170px}}
 
 /* "We are Open" badge - WhatsApp green (16 Dec 2026) */
-.text-bg-wa{color:#fff !important;background-color:#25d366 !important}
+.text-bg-wa{color:#fff !important;background-color:#128c7e !important}
